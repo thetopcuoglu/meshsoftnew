@@ -1,0 +1,32 @@
+{
+  "name": "textile-stock-math",
+  "version": "1.0.0",
+  "description": "Pure TypeScript library for Pantone-based textile stock management",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "demo": "tsx demo.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "textile",
+    "stock",
+    "pantone",
+    "inventory",
+    "bom",
+    "manufacturing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.1"
+  }
+}
